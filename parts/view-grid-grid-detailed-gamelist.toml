@@ -150,7 +150,7 @@ columns = "$grid_columns"
 rows = "$grid_rows"
 rect = { h = "$grid_rect_h", w = "$grid_rect_w", x = "$grid_rect_x", y = "$grid_rect_y" }
 anchor = "center"
-item = { color = "$gamescountColor", fill = "#00000010", font = "_inc/fonts/Gilroy-Bold.ttf", image = ["$grid_item_image_0", "system.logo"], radius = 0.002, text = "${item.name}" }
+item = { color = "$gamescountColor", fill = "#00000010", font = "_inc/fonts/Gilroy-Bold.ttf", image = ["$grid_item_image_0", "$grid_item_image_1", "system.image"], radius = 0.002, text = "${item.name}" }
 loop = false
 opacity = 0.95
 selected = { frame = { color = "$gridSelectorColor", radius = 0.012, width = 0.006 }, opacity = 1.0, scale = 1.05 }
@@ -169,7 +169,7 @@ z = 4
 [[view.grid-grid-detailed-gamelist.games.el]]
 id = "help"
 kind = "hints"
-rect = { h = 0.045, w = 0.5, x = 0.0, y = "$help_rect_y_4" }
+rect = { h = 0.045, w = 0.5, x = 0.0, y = "$help_rect_y_10" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -179,7 +179,7 @@ z = 995
 [[view.grid-grid-detailed-gamelist.games.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = 0.045, w = 0.5, x = 0.0, y = "$help_rect_y_2" }
+rect = { h = 0.045, w = 0.5, x = 0.0, y = "$help_rect_y_5" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -189,7 +189,7 @@ z = 995
 [[view.grid-grid-detailed-gamelist.games.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = 0.045, w = 0.5, x = 0.0, y = "$help_rect_y_6" }
+rect = { h = 0.045, w = 0.5, x = 0.0, y = "$help_rect_y_11" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -971,7 +971,7 @@ long_text = "scroll"
 [[view.grid-grid-detailed-gamelist.details.el]]
 id = "fundo-ficha"
 kind = "rect"
-rect = { h = 0.91879, w = 0.46981, x = 0.51499, y = -0.01499 }
+rect = { h = 0.8776, w = 0.4512, x = 0.5144, y = 0.0256 }
 fill = "#00000099"
 radius = 0.012
 z = 899
@@ -980,12 +980,12 @@ z = 899
 id = "capa"
 kind = "image"
 src = ["game.cover", "game.screenshot"]
-rect = { h = 0.74659, w = 0.43982, x = 0.52999, y = 0.0 }
+rect = { h = 0.71299, w = 0.4224, x = 0.5288, y = 0.04 }
 radius = 0.01
 z = 900
 
 [[view.grid-grid-detailed-gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.075, w = 0.43982, x = 0.52999, y = 0.78214 }
+rect = { h = 0.075, w = 0.4224, x = 0.5288, y = 0.78694 }
 z = 900

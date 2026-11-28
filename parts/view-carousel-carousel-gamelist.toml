@@ -13,7 +13,7 @@ z = 4
 [[view.carousel-carousel-gamelist.systems.el]]
 id = "help"
 kind = "hints"
-rect = { h = "$help_rect_h", w = 1.0, x = 0.0, y = "$help_rect_y" }
+rect = { h = "$help_rect_h", w = 1.0, x = 0.0, y = "$help_rect_y_4" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -23,7 +23,7 @@ z = 995
 [[view.carousel-carousel-gamelist.systems.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = 0.045, w = 1.0, x = 0.0, y = "$help_rect_y_2" }
+rect = { h = 0.045, w = 1.0, x = 0.0, y = "$help_rect_y_12" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -33,7 +33,7 @@ z = 995
 [[view.carousel-carousel-gamelist.systems.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y_3" }
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y_6" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -150,7 +150,7 @@ axis = "horizontal"
 visible = "$system-carousel_visible"
 rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.48 }
 anchor = "left"
-item = { h = "$system-carousel_item_h", image = "$grid_item_image_0", text = "${item.name}", w = "$system-carousel_item_w" }
+item = { h = "$system-carousel_item_h", image = ["$grid_item_image_0", "$grid_item_image_1", "system.image"], text = "${item.name}", w = "$system-carousel_item_w" }
 loop = true
 opacity = 0.9
 selected = { opacity = 1.0, scale = 1.5 }
@@ -168,7 +168,7 @@ z = 4
 [[view.carousel-carousel-gamelist.games.el]]
 id = "help"
 kind = "hints"
-rect = { h = "$help_rect_h", w = 1.0, x = 0.0, y = "$help_rect_y" }
+rect = { h = "$help_rect_h", w = 1.0, x = 0.0, y = "$help_rect_y_4" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -178,7 +178,7 @@ z = 995
 [[view.carousel-carousel-gamelist.games.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = 0.045, w = 1.0, x = 0.0, y = "$help_rect_y_2" }
+rect = { h = 0.045, w = 1.0, x = 0.0, y = "$help_rect_y_5" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -188,7 +188,7 @@ z = 995
 [[view.carousel-carousel-gamelist.games.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y_3" }
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y_6" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
@@ -972,7 +972,7 @@ long_text = "scroll"
 [[view.carousel-carousel-gamelist.details.el]]
 id = "fundo-ficha"
 kind = "rect"
-rect = { h = 0.94781, w = 0.43569, x = 0.55041, y = -0.0139 }
+rect = { h = 0.88661, w = 0.41689, x = 0.5498, y = 0.0267 }
 fill = "#00000099"
 radius = 0.012
 z = 899
@@ -981,12 +981,12 @@ z = 899
 id = "capa"
 kind = "image"
 src = ["game.cover", "game.screenshot"]
-rect = { h = 0.7728, w = 0.40788, x = 0.56431, y = 0.0 }
+rect = { h = 0.7224, w = 0.39028, x = 0.56311, y = 0.04 }
 radius = 0.01
 z = 900
 
 [[view.carousel-carousel-gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.075, w = 0.40788, x = 0.56431, y = 0.8096 }
+rect = { h = 0.075, w = 0.39028, x = 0.56311, y = 0.7968 }
 z = 900
