@@ -1,0 +1,550 @@
+[view.carousel-boxart-carousel-gamelist]
+name = { en = "[Carousel] Carousel: Boxart" }
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "background-art"
+kind = "image"
+src = "$background-art_src"
+rect = { h = 1.0, w = 1.0, x = 0.5, y = 0.5 }
+anchor = "center"
+fit = "cover"
+z = 4
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "help"
+kind = "hints"
+rect = { h = "$help_rect_h", w = 1.0, x = 0.0, y = "$help_rect_y" }
+align = "center"
+badge = "$clockColor"
+color = "$clockColor"
+when = { aspect = ["classic"] }
+z = 995
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "help-square"
+kind = "hints"
+rect = { h = 0.045, w = 1.0, x = 0.0, y = "$help_rect_y_2" }
+align = "center"
+badge = "$clockColor"
+color = "$clockColor"
+when = { aspect = ["square"] }
+z = 995
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "help-wide"
+kind = "hints"
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y_3" }
+align = "center"
+badge = "$clockColor"
+color = "$clockColor"
+when = { aspect = ["wide"] }
+z = 995
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "clock"
+kind = "status"
+rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+color = "$clockColor"
+when = { aspect = ["classic"] }
+z = 996
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "clock-square"
+kind = "status"
+rect = { h = "$clock_rect_h_2", w = 0.2, x = -0.184, y = 0.01 }
+color = "$clockColor"
+when = { aspect = ["square"] }
+z = 996
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "clock-wide"
+kind = "status"
+rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+color = "$clockColor"
+when = { aspect = ["wide"] }
+z = 996
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "games-count"
+kind = "text"
+text = "${system.games}"
+rect = { h = "$games-count_rect_h", w = "$games-count_rect_w_4", x = "$games-count_rect_x_4", y = "$games-count_rect_y_4" }
+anchor = "bottom-left"
+color = "$gamescountColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+opacity = 0.8
+size = "$games-count_rect_h"
+upper = true
+when = { aspect = ["classic"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "games-count-square"
+kind = "text"
+text = "${system.games}"
+rect = { h = "$games-count_rect_h_2", w = "$games-count_rect_w_5", x = "$games-count_rect_x_5", y = "$games-count_rect_y_5" }
+anchor = "bottom-left"
+color = "$gamescountColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+opacity = 0.8
+size = "$games-count_rect_h_2"
+upper = true
+when = { aspect = ["square"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "games-count-wide"
+kind = "text"
+text = "${system.games}"
+rect = { h = "$games-count_rect_h", w = "$games-count_rect_w_6", x = "$games-count_rect_x_6", y = "$games-count_rect_y_6" }
+anchor = "bottom-left"
+color = "$gamescountColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+opacity = 0.8
+size = "$games-count_rect_h"
+upper = true
+when = { aspect = ["wide"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "gamesicon"
+kind = "image"
+src = "_inc/images/gamescount.svg"
+rect = { h = "$games-count_rect_h", w = "$gamesicon_rect_w", x = "$gamesicon_rect_x_4", y = "$games-count_rect_y_4" }
+anchor = "bottom-right"
+fit = "stretch"
+opacity = 0.8
+tint = "$gamescountColor"
+when = { aspect = ["classic"] }
+z = 120
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "gamesicon-square"
+kind = "image"
+src = "_inc/images/gamescount.svg"
+rect = { h = "$games-count_rect_h_2", w = "$gamesicon_rect_w_2", x = "$gamesicon_rect_x_5", y = "$games-count_rect_y_5" }
+anchor = "bottom-right"
+fit = "stretch"
+opacity = 0.8
+tint = "$gamescountColor"
+when = { aspect = ["square"] }
+z = 120
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "gamesicon-wide"
+kind = "image"
+src = "_inc/images/gamescount.svg"
+rect = { h = "$games-count_rect_h", w = "$gamesicon_rect_w_3", x = "$gamesicon_rect_x_6", y = "$games-count_rect_y_6" }
+anchor = "bottom-right"
+fit = "stretch"
+opacity = 0.8
+tint = "$gamescountColor"
+when = { aspect = ["wide"] }
+z = 120
+
+[[view.carousel-boxart-carousel-gamelist.systems.el]]
+id = "system-carousel"
+kind = "carousel"
+of = "systems"
+axis = "horizontal"
+visible = "$system-carousel_visible"
+rect = { h = 1.0, w = 1.0, x = 0.0, y = 0.48 }
+anchor = "left"
+item = { h = "$system-carousel_item_h", image = "$grid_item_image_0", text = "${item.name}", w = "$system-carousel_item_w" }
+loop = true
+opacity = 0.9
+selected = { opacity = 1.0, scale = 1.5 }
+z = 28
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "background-art"
+kind = "image"
+src = "$background-art_src"
+rect = { h = 1.0, w = 1.0, x = 0.5, y = 0.5 }
+anchor = "center"
+fit = "cover"
+z = 4
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "help"
+kind = "hints"
+rect = { h = 0.045, w = 0.96, x = 0.0, y = "$help_rect_y_4" }
+align = "right"
+badge = "$clockColor"
+color = "$clockColor"
+when = { aspect = ["classic"] }
+z = 995
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "help-square"
+kind = "hints"
+rect = { h = 0.045, w = 0.96, x = 0.0, y = "$help_rect_y_2" }
+align = "right"
+badge = "$clockColor"
+color = "$clockColor"
+when = { aspect = ["square"] }
+z = 995
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "help-wide"
+kind = "hints"
+rect = { h = "$help_rect_h_3", w = 0.96, x = 0.0, y = "$help_rect_y_5" }
+align = "right"
+badge = "$clockColor"
+color = "$clockColor"
+when = { aspect = ["wide"] }
+z = 995
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "clock"
+kind = "status"
+rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+color = "$rowBadgeColor"
+when = { aspect = ["classic"] }
+z = 996
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "clock-square"
+kind = "status"
+rect = { h = "$clock_rect_h_2", w = 0.2, x = -0.184, y = 0.01 }
+color = "$rowBadgeColor"
+when = { aspect = ["square"] }
+z = 996
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "clock-wide"
+kind = "status"
+rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+color = "$rowBadgeColor"
+when = { aspect = ["wide"] }
+z = 996
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "system-logo"
+kind = "image"
+src = "_inc/system-logo/${system}.svg"
+rect = { h = "$system-logo_rect_h", w = "$system-logo_rect_w", x = "$system-logo-x", y = "$games-count_rect_y" }
+anchor = "left"
+align = "left"
+opacity = "$system-logo_opacity_2"
+tint = "$system-logo_tint"
+when = { aspect = ["classic"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "system-logo-square"
+kind = "image"
+src = "_inc/system-logo/${system}.svg"
+rect = { h = "$system-logo_rect_h_2", w = "$system-logo_rect_w", x = "$system-logo-x", y = "$games-count_rect_y_2" }
+anchor = "left"
+align = "left"
+opacity = "$system-logo_opacity_2"
+tint = "$system-logo_tint"
+when = { aspect = ["square"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "system-logo-wide"
+kind = "image"
+src = "_inc/system-logo/${system}.svg"
+rect = { h = "$system-logo_rect_h_3", w = "$system-logo_rect_w_2", x = "$system-logo-x", y = "$games-count_rect_y_3" }
+anchor = "left"
+align = "left"
+opacity = "$system-logo_opacity_2"
+tint = "$system-logo_tint"
+when = { aspect = ["wide"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "divider"
+kind = "rect"
+rect = { h = 0.002, w = 0.98175, x = 0.5, y = "$grid-name-x" }
+anchor = "center"
+fill = "$gamescountColor"
+when = { aspect = ["classic"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "divider-square"
+kind = "rect"
+rect = { h = 0.002, w = 0.98175, x = 0.5, y = "$divider_rect_y" }
+anchor = "center"
+fill = "$gamescountColor"
+when = { aspect = ["square"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "divider-wide"
+kind = "rect"
+rect = { h = 0.002, w = 0.98175, x = 0.5, y = "$divider_rect_y_2" }
+anchor = "center"
+fill = "$gamescountColor"
+when = { aspect = ["wide"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "fade-bottom"
+kind = "image"
+src = "_inc/images/grid-fade.png"
+rect = { h = 0.025, w = 0.98175, x = 0.5, y = "$grid-name-x" }
+anchor = "bottom"
+fit = "stretch"
+opacity = 0.5
+when = { aspect = ["classic"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "fade-bottom-square"
+kind = "image"
+src = "_inc/images/grid-fade.png"
+rect = { h = 0.025, w = 0.98175, x = 0.5, y = "$divider_rect_y" }
+anchor = "bottom"
+fit = "stretch"
+opacity = 0.5
+when = { aspect = ["square"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "fade-bottom-wide"
+kind = "image"
+src = "_inc/images/grid-fade.png"
+rect = { h = 0.025, w = 0.98175, x = 0.5, y = "$divider_rect_y_2" }
+anchor = "bottom"
+fit = "stretch"
+opacity = 0.5
+when = { aspect = ["wide"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "cart-divider"
+kind = "rect"
+rect = { h = "$cart-divider_rect_h", w = 0.0015, x = "$cart-divider-x", y = "$games-count_rect_y" }
+anchor = "center"
+fill = "$gamescountColor"
+opacity = 0.8
+when = { aspect = ["classic"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "cart-divider-square"
+kind = "rect"
+rect = { h = "$cart-divider_rect_h_2", w = 0.002, x = "$cart-divider-x", y = "$games-count_rect_y_2" }
+anchor = "center"
+fill = "$gamescountColor"
+opacity = 0.8
+when = { aspect = ["square"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "cart-divider-wide"
+kind = "rect"
+rect = { h = "$cart-divider_rect_h_3", w = 0.00112, x = "$cart-divider-x", y = "$games-count_rect_y_3" }
+anchor = "center"
+fill = "$gamescountColor"
+opacity = 0.8
+when = { aspect = ["wide"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-name"
+kind = "text"
+text = "${game.name}"
+rect = { h = "$game-name_rect_h", w = "$game-name_rect_w", x = "$grid-name-x", y = "$game-name_rect_y" }
+anchor = "right"
+align = "right"
+color = "$gridNameColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+size = "$game-name_size"
+valign = "top"
+when = { aspect = ["classic"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-name-square"
+kind = "text"
+text = "${game.name}"
+rect = { h = "$game-name_rect_h_2", w = "$game-name_rect_w", x = "$grid-name-x", y = "$game-name_rect_y_2" }
+anchor = "right"
+align = "right"
+color = "$gridNameColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+size = "$game-name_size_2"
+valign = "top"
+when = { aspect = ["square"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-name-wide"
+kind = "text"
+text = "${game.name}"
+rect = { h = "$game-name_rect_h_3", w = "$game-name_rect_w_2", x = "$grid-name-x", y = "$game-name_rect_y_3" }
+anchor = "right"
+align = "right"
+color = "$gridNameColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+size = "$games-count_rect_h"
+valign = "top"
+when = { aspect = ["wide"] }
+z = 40
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-cartridge"
+kind = "image"
+src = "game.cover"
+rect = { h = "$game-cartridge_rect_h", w = "$grid-cart-w", x = "$grid-cart-x", y = "$games-count_rect_y" }
+anchor = "left"
+align = "left"
+when = { aspect = ["classic"] }
+z = 28
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-cartridge-square"
+kind = "image"
+src = "game.cover"
+rect = { h = "$game-cartridge_rect_h_2", w = "$grid-cart-w", x = "$grid-cart-x", y = "$games-count_rect_y_2" }
+anchor = "left"
+align = "left"
+when = { aspect = ["square"] }
+z = 28
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-cartridge-wide"
+kind = "image"
+src = "game.cover"
+rect = { h = "$game-cartridge_rect_h_3", w = "$grid-cart-w", x = "$grid-cart-x", y = "$games-count_rect_y_3" }
+anchor = "left"
+align = "left"
+when = { aspect = ["wide"] }
+z = 28
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-marquee"
+kind = "image"
+src = "game.logo"
+rect = { h = "$game-marquee_rect_h", w = "$game-marquee_rect_w", x = 0.5, y = "$game-marquee_rect_y" }
+anchor = "top"
+when = { aspect = ["classic"] }
+z = 28
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-marquee-square"
+kind = "image"
+src = "game.logo"
+rect = { h = "$game-marquee_rect_h_2", w = "$game-marquee_rect_w_2", x = 0.5, y = "$game-marquee_rect_y_2" }
+anchor = "top"
+when = { aspect = ["square"] }
+z = 28
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-marquee-wide"
+kind = "image"
+src = "game.logo"
+rect = { h = "$game-marquee_rect_h_3", w = "$game-marquee_rect_w_3", x = 0.5, y = "$game-marquee_rect_y_3" }
+anchor = "top"
+when = { aspect = ["wide"] }
+z = 28
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "background-art-gradient"
+kind = "image"
+src = "_inc/images/background-art-gradient-dark.svg"
+rect = { h = 0.4, w = 1.0, x = 0.5, y = 0.0 }
+anchor = "top"
+fit = "stretch"
+opacity = 0.5
+rotate = 180.0
+tint = "#000000FF"
+z = 8
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-media"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+rect = { h = 1.0, w = 1.0, x = 0.5, y = "$game-media_rect_y_4" }
+anchor = "bottom"
+delay = 3.0
+fit = "cover"
+when = { aspect = ["classic"] }
+z = 4
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-media-square"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+rect = { h = 1.0, w = 1.0, x = 0.5, y = "$game-media_rect_y_5" }
+anchor = "bottom"
+delay = 3.0
+fit = "cover"
+when = { aspect = ["square"] }
+z = 4
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "game-media-wide"
+kind = "video"
+src = "game.video"
+fallback = ["game.screenshot", "game.cover"]
+rect = { h = 1.0, w = 1.0, x = 0.5, y = "$game-media_rect_y_6" }
+anchor = "bottom"
+delay = 3.0
+fit = "cover"
+when = { aspect = ["wide"] }
+z = 4
+
+[[view.carousel-boxart-carousel-gamelist.games.el]]
+id = "gamelistcarousel"
+kind = "carousel"
+of = "games"
+axis = "horizontal"
+visible = "$gamelistcarousel_visible"
+rect = { h = 1.0, w = 1.0, x = "$gamelistcarousel_rect_x", y = "$carousel-y" }
+anchor = "bottom"
+item = { h = 0.55, image = ["game.cover"], text = "${item.name}", w = "$gamelistcarousel_item_w_2" }
+loop = true
+opacity = 1.0
+selected = { opacity = 1.0, scale = 1.2 }
+z = 20
+
+# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+[view.carousel-boxart-carousel-gamelist.details]
+base = "games"
+remove = ["gamelistcarousel"]
+
+[[view.carousel-boxart-carousel-gamelist.details.el]]
+id = "fundo-ficha"
+kind = "rect"
+rect = { h = 0.92925, w = 0.67, x = 0.015, y = -0.015 }
+fill = "#00000099"
+radius = 0.012
+z = 899
+
+[[view.carousel-boxart-carousel-gamelist.details.el]]
+id = "capa"
+kind = "image"
+src = ["game.cover", "game.screenshot"]
+rect = { h = 0.44962, w = 0.64, x = 0.03, y = 0.0 }
+radius = 0.01
+z = 900
+
+[[view.carousel-boxart-carousel-gamelist.details.el]]
+id = "ficha"
+kind = "fields"
+rows = [
+  { label = "@genre", value = "${game.genre}" },
+  { label = "@players", value = "${game.players}" },
+  { label = "@developer", value = "${game.developer}" },
+  { label = "@last_played", value = "${game.last_played}" },
+]
+rect = { h = 0.28776, w = 0.64, x = 0.03, y = 0.4766 }
+size = 0.02975
+upper_labels = true
+z = 900
+font = "_inc/fonts/Gilroy-Bold.ttf"
+color = "$gridNameColor"
+
+[[view.carousel-boxart-carousel-gamelist.details.el]]
+id = "botoes"
+kind = "actions"
+rect = { h = 0.075, w = 0.64, x = 0.03, y = 0.79134 }
+z = 900

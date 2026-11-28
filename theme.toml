@@ -1,0 +1,14 @@
+# Canvas, by Siddy212 (original) (CC BY-NC-SA 2.0), for ES-DE; converted for the Arch R launcher.
+include = ["parts/vars.toml", "parts/options.toml", "parts/view-grid-textlist-gamelist.toml", "parts/view-grid-textlist-flipped-gamelist.toml", "parts/view-grid-carousel-gamelist.toml", "parts/view-grid-boxart-carousel-gamelist.toml", "parts/view-grid-grid-basic-gamelist.toml", "parts/view-grid-grid-detailed-gamelist.toml", "parts/view-grid-grid-detailed-flipped-gamelist.toml", "parts/view-grid-row-gamelist.toml", "parts/view-carousel-textlist-gamelist.toml", "parts/view-carousel-textlist-flipped-gamelist.toml", "parts/view-carousel-carousel-gamelist.toml", "parts/view-carousel-boxart-carousel-gamelist.toml", "parts/view-carousel-grid-basic-gamelist.toml", "parts/view-carousel-grid-detailed-gamelist.toml", "parts/view-carousel-grid-detailed-flipped-gamelist.toml", "parts/view-carousel-row-gamelist.toml"]
+name = "Canvas"
+default_view = "grid-textlist-gamelist"
+description = { en = "Canvas by Siddy212, from ES-DE: a grid of illustrated system cards and a tidy game list with every detail.", pt_BR = "Canvas de Siddy212, vindo do ES-DE: grade de cartões ilustrados dos sistemas e lista de jogos com todos os detalhes." }
+author = "Siddy212 (original); Arch R (conversion)"
+version = "1.0.0"
+min_launcher = "0.6.0"
+license = "CC BY-NC-SA 2.0"
+accent = "$gamelistSelectorColor"
+accent_text = "#FFFFFFFF"
+background = "#000000"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+text = "$gamelistPrimaryColor"
