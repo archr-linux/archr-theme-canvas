@@ -17,63 +17,110 @@ rect = { h = "$help_rect_h", w = 1.0, x = 0.0, y = "$help_rect_y" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+gap = 0.003
+icon_gap = 0.001
+icons = "_esde/help"
+size = "$help_size"
+upper = true
 when = { aspect = ["classic"] }
 z = 995
 
 [[view.grid-grid-detailed-flipped-gamelist.systems.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = 0.045, w = 1.0, x = 0.0, y = "$help_rect_y_2" }
+rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y_2" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+gap = 0.003
+icon_gap = 0.001
+icons = "_esde/help"
+size = "$help_size_2"
+upper = true
 when = { aspect = ["square"] }
 z = 995
 
 [[view.grid-grid-detailed-flipped-gamelist.systems.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = "$help_rect_h_2", w = 1.0, x = 0.0, y = "$help_rect_y_3" }
+rect = { h = "$help_rect_h_3", w = 1.0, x = 0.0, y = "$help_rect_y_3" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+gap = 0.003
+icon_gap = 0.001
+icons = "_esde/help"
+size = "$help_size_3"
+upper = true
 when = { aspect = ["wide"] }
 z = 995
 
 [[view.grid-grid-detailed-flipped-gamelist.systems.el]]
 id = "clock"
-kind = "status"
-rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = 0.66, x = 0.016, y = 0.01 }
 color = "$clockColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
+size = "$clock_size"
+valign = "top"
 when = { aspect = ["classic"] }
-z = 996
+z = 320
 
 [[view.grid-grid-detailed-flipped-gamelist.systems.el]]
 id = "clock-square"
-kind = "status"
-rect = { h = "$clock_rect_h_2", w = 0.2, x = -0.184, y = 0.01 }
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h_2", w = 0.66, x = 0.016, y = 0.01 }
 color = "$clockColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
+size = "$clock_size_2"
+valign = "top"
 when = { aspect = ["square"] }
-z = 996
+z = 320
 
 [[view.grid-grid-detailed-flipped-gamelist.systems.el]]
 id = "clock-wide"
-kind = "status"
-rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = 0.66, x = 0.016, y = 0.01 }
 color = "$clockColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
+size = "$clock_size"
+valign = "top"
 when = { aspect = ["wide"] }
+z = 320
+
+[[view.grid-grid-detailed-flipped-gamelist.systems.el]]
+id = "systemstatus"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = 0.684, y = 0.01 }
+align = "right"
+color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+icons = "_esde/status"
 z = 996
 
 [[view.grid-grid-detailed-flipped-gamelist.systems.el]]
 id = "games-count"
 kind = "text"
 text = "${system.count}"
-rect = { h = "$games-count_rect_h", w = "$games-count_rect_w", x = "$games-count_rect_x", y = "$games-count_rect_y" }
+rect = { h = "$clock_size", w = "$games-count_rect_w", x = "$games-count_rect_x", y = "$games-count_rect_y" }
 anchor = "left"
 color = "$gamescountColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = 0.8
-size = "$games-count_rect_h"
+size = "$clock_size"
 upper = true
 when = { aspect = ["classic"] }
 z = 40
@@ -82,12 +129,13 @@ z = 40
 id = "games-count-square"
 kind = "text"
 text = "${system.count}"
-rect = { h = "$games-count_rect_h_2", w = "$games-count_rect_w_2", x = "$games-count_rect_x_2", y = "$games-count_rect_y_2" }
+rect = { h = "$clock_size_2", w = "$games-count_rect_w_2", x = "$games-count_rect_x_2", y = "$games-count_rect_y_2" }
 anchor = "left"
 color = "$gamescountColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = 0.8
-size = "$games-count_rect_h_2"
+size = "$clock_size_2"
 upper = true
 when = { aspect = ["square"] }
 z = 40
@@ -96,12 +144,13 @@ z = 40
 id = "games-count-wide"
 kind = "text"
 text = "${system.count}"
-rect = { h = "$games-count_rect_h", w = "$games-count_rect_w_3", x = "$games-count_rect_x_3", y = "$games-count_rect_y_3" }
+rect = { h = "$clock_size", w = "$games-count_rect_w_3", x = "$games-count_rect_x_3", y = "$games-count_rect_y_3" }
 anchor = "left"
 color = "$gamescountColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = 0.8
-size = "$games-count_rect_h"
+size = "$clock_size"
 upper = true
 when = { aspect = ["wide"] }
 z = 40
@@ -110,7 +159,7 @@ z = 40
 id = "gamesicon"
 kind = "image"
 src = "_inc/images/gamescount.svg"
-rect = { h = "$games-count_rect_h", w = "$gamesicon_rect_w", x = "$gamesicon_rect_x", y = "$games-count_rect_y" }
+rect = { h = "$clock_size", w = "$gamesicon_rect_w", x = "$gamesicon_rect_x", y = "$games-count_rect_y" }
 anchor = "right"
 fit = "stretch"
 opacity = 0.8
@@ -122,7 +171,7 @@ z = 120
 id = "gamesicon-square"
 kind = "image"
 src = "_inc/images/gamescount.svg"
-rect = { h = "$games-count_rect_h_2", w = "$gamesicon_rect_w_2", x = "$gamesicon_rect_x_2", y = "$games-count_rect_y_2" }
+rect = { h = "$clock_size_2", w = "$gamesicon_rect_w_2", x = "$gamesicon_rect_x_2", y = "$games-count_rect_y_2" }
 anchor = "right"
 fit = "stretch"
 opacity = 0.8
@@ -134,7 +183,7 @@ z = 120
 id = "gamesicon-wide"
 kind = "image"
 src = "_inc/images/gamescount.svg"
-rect = { h = "$games-count_rect_h", w = "$gamesicon_rect_w_3", x = "$gamesicon_rect_x_3", y = "$games-count_rect_y_3" }
+rect = { h = "$clock_size", w = "$gamesicon_rect_w_3", x = "$gamesicon_rect_x_3", y = "$games-count_rect_y_3" }
 anchor = "right"
 fit = "stretch"
 opacity = 0.8
@@ -150,10 +199,11 @@ columns = "$grid_columns"
 rows = "$grid_rows"
 rect = { h = "$grid_rect_h", w = "$grid_rect_w", x = "$grid_rect_x", y = "$grid_rect_y" }
 anchor = "center"
-item = { color = "$gamescountColor", fill = "#00000010", font = "_inc/fonts/Gilroy-Bold.ttf", image = ["$grid_item_image_0", "$grid_item_image_1", "system.image"], radius = 0.002, text = "${item.name}" }
+favorite = false
+item = { color = "$gamescountColor", fill = "#00000010", font = "_inc/fonts/Gilroy-Bold.ttf", h = "$grid_item_h", image = ["$grid_item_image_0"], radius = 0.002, size = 0.03485, text = "${item.name}", w = "$grid_item_w", wrap = true }
 loop = false
 opacity = 0.95
-selected = { frame = { color = "$gridSelectorColor", radius = 0.012, width = 0.006 }, opacity = 1.0, scale = 1.05 }
+selected = { frame = { box = "$grid_selected_frame_box", image = "$selectorImagePath", slice = 0, tint = "$gridSelectorColor" }, opacity = 1.0, scale = 1.05 }
 spacing = 0.0
 z = 36
 
@@ -169,55 +219,101 @@ z = 4
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "help"
 kind = "hints"
-rect = { h = 0.045, w = 0.5, x = 0.5, y = "$help_rect_y_10" }
+rect = { h = 0.02167, w = 0.5, x = 0.5, y = "$help_rect_y_7" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+gap = 0.003
+icon_gap = 0.001
+icons = "_esde/help"
+size = 0.01548
+upper = true
 when = { aspect = ["classic"] }
 z = 995
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "help-square"
 kind = "hints"
-rect = { h = 0.045, w = 0.5, x = 0.5, y = "$help_rect_y_5" }
+rect = { h = 0.01625, w = 0.5, x = 0.5, y = "$help_rect_y_8" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+gap = 0.003
+icon_gap = 0.001
+icons = "_esde/help"
+size = 0.01161
+upper = true
 when = { aspect = ["square"] }
 z = 995
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "help-wide"
 kind = "hints"
-rect = { h = 0.045, w = 0.5, x = 0.5, y = "$help_rect_y_11" }
+rect = { h = 0.02957, w = 0.5, x = 0.5, y = "$help_rect_y_9" }
 align = "center"
 badge = "$clockColor"
 color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+gap = 0.003
+icon_gap = 0.001
+icons = "_esde/help"
+size = 0.02112
+upper = true
 when = { aspect = ["wide"] }
 z = 995
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "clock"
-kind = "status"
-rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = 0.66, x = 0.016, y = 0.01 }
 color = "$clockColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
+size = "$clock_size"
+valign = "top"
 when = { aspect = ["classic"] }
-z = 996
+z = 320
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "clock-square"
-kind = "status"
-rect = { h = "$clock_rect_h_2", w = 0.2, x = -0.184, y = 0.01 }
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h_2", w = 0.66, x = 0.016, y = 0.01 }
 color = "$clockColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
+size = "$clock_size_2"
+valign = "top"
 when = { aspect = ["square"] }
-z = 996
+z = 320
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "clock-wide"
-kind = "status"
-rect = { h = "$clock_rect_h", w = 0.2, x = -0.184, y = 0.01 }
+kind = "text"
+text = "${clock}"
+rect = { h = "$clock_rect_h", w = 0.66, x = 0.016, y = 0.01 }
 color = "$clockColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
+size = "$clock_size"
+valign = "top"
 when = { aspect = ["wide"] }
+z = 320
+
+[[view.grid-grid-detailed-flipped-gamelist.games.el]]
+id = "systemstatus"
+kind = "systemstatus"
+rect = { h = 0.035, w = 0.3, x = 0.684, y = 0.01 }
+align = "right"
+color = "$clockColor"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+icons = "_esde/status"
 z = 996
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
@@ -298,12 +394,13 @@ kind = "grid"
 of = "games"
 columns = "$grid_columns_3"
 rows = "$grid_rows_3"
-rect = { h = "$grid_rect_h_3", w = "$grid_rect_w_3", x = "$grid_rect_x_4", y = 0.0 }
+rect = { h = "$grid_rect_h_3", w = "$grid_rect_w_3", x = "$grid_rect_x_4", y = "$grid_rect_y_3" }
 anchor = "top"
-item = { color = "#FFFFFFFF", fill = "#00000095", font = "_inc/fonts/Gilroy-Bold.ttf", image = ["game.cover"], radius = 0.004, text = "${item.name}" }
+favorite = false
+item = { color = "#FFFFFFFF", fill = "#00000095", font = "_inc/fonts/Gilroy-Bold.ttf", h = "$grid_item_h_3", image = ["game.cover"], radius = 0.004, size = 0.01984, text = "${item.name}", w = "$grid_item_w_3", wrap = true }
 loop = false
 opacity = 1.0
-selected = { frame = { color = "$gridSelectorColor", radius = 0.012, width = 0.006 }, opacity = 1.0, scale = 1.04 }
+selected = { frame = { box = 1.01064, image = "$grid_selected_frame_image_3", slice = 0, tint = "$gridSelectorColor" }, opacity = 1.0, scale = 1.04 }
 spacing = 0.0
 z = 36
 
@@ -356,11 +453,12 @@ kind = "rating"
 rect = { h = 0.024, w = 0.09, x = 0.57587, y = 0.5635 }
 anchor = "center"
 color = "$gameMetadataColor"
+empty = "$gameMetadataColor"
 opacity = "$game-rating-extended_opacity"
 size = 0.024
 spacing = 0.0
-star = "_inc/images/icon-star-filled.svg"
-star_empty = "_inc/images/icon-star-unfilled.svg"
+star = "_inc/images/icon-star-filled.png"
+star_empty = "_inc/images/icon-star-unfilled.png"
 when = { aspect = ["classic"] }
 z = 160
 
@@ -370,11 +468,12 @@ kind = "rating"
 rect = { h = "$game-rating-extended_rect_h", w = "$game-rating-extended_rect_w", x = 0.612, y = 0.502 }
 anchor = "center"
 color = "$gameMetadataColor"
+empty = "$gameMetadataColor"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h"
 spacing = 0.0
-star = "_inc/images/icon-star-filled.svg"
-star_empty = "_inc/images/icon-star-unfilled.svg"
+star = "_inc/images/icon-star-filled.png"
+star_empty = "_inc/images/icon-star-unfilled.png"
 when = { aspect = ["square"] }
 z = 160
 
@@ -384,24 +483,27 @@ kind = "rating"
 rect = { h = "$game-rating-extended_rect_h_2", w = "$game-rating-extended_rect_w_2", x = 0.5825, y = 0.562 }
 anchor = "center"
 color = "$gameMetadataColor"
+empty = "$gameMetadataColor"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h_2"
 spacing = 0.0
-star = "_inc/images/icon-star-filled.svg"
-star_empty = "_inc/images/icon-star-unfilled.svg"
+star = "_inc/images/icon-star-filled.png"
+star_empty = "_inc/images/icon-star-unfilled.png"
 when = { aspect = ["wide"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-releasedate-extended"
 kind = "text"
-text = "${game.year}"
-rect = { h = "$game-releasedate-extended_rect_h", w = 0.116, x = 0.54819, y = 0.612 }
+text = "${game.date.month|@game.unknown}"
+rect = { h = "$game-releasedate-extended_rect_h", w = 0.1, x = 0.54819, y = 0.612 }
 anchor = "left"
 color = "$gameMetadataColor"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
 opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
 size = "$game-releasedate-extended_rect_h"
 when = { aspect = ["classic"] }
 z = 160
@@ -409,13 +511,15 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-releasedate-extended-square"
 kind = "text"
-text = "${game.year}"
-rect = { h = "$game-rating-extended_rect_h", w = 0.1845, x = 0.559, y = 0.547 }
+text = "${game.date.month|@game.unknown}"
+rect = { h = "$game-rating-extended_rect_h", w = 0.1685, x = 0.559, y = 0.547 }
 anchor = "left"
 color = "$gameMetadataColor"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
 opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
 size = "$game-rating-extended_rect_h"
 when = { aspect = ["square"] }
 z = 160
@@ -423,13 +527,15 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-releasedate-extended-wide"
 kind = "text"
-text = "${game.year}"
-rect = { h = "$game-rating-extended_rect_h_2", w = 0.1164, x = 0.54829, y = 0.615 }
+text = "${game.date.month|@game.unknown}"
+rect = { h = "$game-rating-extended_rect_h_2", w = 0.1004, x = 0.54829, y = 0.615 }
 anchor = "left"
 color = "$gameMetadataColor"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
 opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
 size = "$game-rating-extended_rect_h_2"
 when = { aspect = ["wide"] }
 z = 160
@@ -437,11 +543,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-lastplayed-extended"
 kind = "text"
-text = "${game.last_played}"
+text = "${game.last_played.never|@game.never}"
 rect = { h = "$game-releasedate-extended_rect_h", w = 0.092, x = 0.87519, y = 0.612 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-releasedate-extended_rect_h"
 when = { aspect = ["classic"] }
@@ -450,11 +557,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-lastplayed-extended-square"
 kind = "text"
-text = "${game.last_played}"
+text = "${game.last_played.never|@game.never}"
 rect = { h = "$game-rating-extended_rect_h", w = 0.22, x = 0.7515, y = 0.636 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h"
 when = { aspect = ["square"] }
@@ -463,11 +571,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-lastplayed-extended-wide"
 kind = "text"
-text = "${game.last_played}"
+text = "${game.last_played.never|@game.never}"
 rect = { h = "$game-rating-extended_rect_h_2", w = 0.097, x = 0.87647, y = 0.615 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h_2"
 when = { aspect = ["wide"] }
@@ -476,55 +585,60 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-name-extended"
 kind = "text"
-text = "${game.name}"
+text = "${game.name|@game.unknown}"
 rect = { h = "$game-releasedate-extended_rect_h", w = 0.419, x = 0.54819, y = 0.5155 }
 anchor = "left"
 color = "$gameMetadataColor"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-rating-extended_opacity"
 size = "$game-releasedate-extended_rect_h"
-valign = "top"
 when = { aspect = ["classic"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-name-extended-square"
 kind = "text"
-text = "${game.name}"
+text = "${game.name|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h", w = 0.414, x = 0.559, y = 0.458 }
 anchor = "left"
 color = "$gameMetadataColor"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h"
-valign = "top"
 when = { aspect = ["square"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-name-extended-wide"
 kind = "text"
-text = "${game.name}"
+text = "${game.name|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h_2", w = 0.425, x = 0.54829, y = 0.512 }
 anchor = "left"
 color = "$gameMetadataColor"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h_2"
-valign = "top"
 when = { aspect = ["wide"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-players-extended"
 kind = "text"
-text = "${game.players.count}"
-rect = { h = "$game-releasedate-extended_rect_h", w = 0.116, x = 0.54819, y = 0.66 }
+text = "${game.players.count|@game.unknown}"
+rect = { h = "$game-releasedate-extended_rect_h", w = 0.1, x = 0.54819, y = 0.66 }
 anchor = "left"
 color = "$gameMetadataColor"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
 opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
 size = "$game-releasedate-extended_rect_h"
 when = { aspect = ["classic"] }
 z = 160
@@ -532,13 +646,15 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-players-extended-square"
 kind = "text"
-text = "${game.players.count}"
-rect = { h = "$game-rating-extended_rect_h", w = 0.1845, x = 0.559, y = 0.5925 }
+text = "${game.players.count|@game.unknown}"
+rect = { h = "$game-rating-extended_rect_h", w = 0.1685, x = 0.559, y = 0.5925 }
 anchor = "left"
 color = "$gameMetadataColor"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
 opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
 size = "$game-rating-extended_rect_h"
 when = { aspect = ["square"] }
 z = 160
@@ -546,13 +662,15 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-players-extended-wide"
 kind = "text"
-text = "${game.players.count}"
-rect = { h = "$game-rating-extended_rect_h_2", w = 0.1165, x = 0.54819, y = 0.666 }
+text = "${game.players.count|@game.unknown}"
+rect = { h = "$game-rating-extended_rect_h_2", w = 0.1005, x = 0.54819, y = 0.666 }
 anchor = "left"
 color = "$gameMetadataColor"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
 opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
 size = "$game-rating-extended_rect_h_2"
 when = { aspect = ["wide"] }
 z = 160
@@ -560,11 +678,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-genre-extended"
 kind = "text"
-text = "${game.genre}"
+text = "${game.genre|@game.unknown}"
 rect = { h = "$game-releasedate-extended_rect_h", w = 0.295, x = 0.67219, y = 0.56405 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-releasedate-extended_rect_h"
 when = { aspect = ["classic"] }
@@ -573,11 +692,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-genre-extended-square"
 kind = "text"
-text = "${game.genre}"
+text = "${game.genre|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h", w = 0.22, x = 0.7515, y = 0.502 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h"
 when = { aspect = ["square"] }
@@ -586,11 +706,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-genre-extended-wide"
 kind = "text"
-text = "${game.genre}"
+text = "${game.genre|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h_2", w = 0.3, x = 0.67269, y = 0.563 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h_2"
 when = { aspect = ["wide"] }
@@ -599,11 +720,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-developer-extended"
 kind = "text"
-text = "${game.developer}"
+text = "${game.developer|@game.unknown}"
 rect = { h = "$game-releasedate-extended_rect_h", w = 0.164, x = 0.67219, y = 0.612 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-releasedate-extended_rect_h"
 when = { aspect = ["classic"] }
@@ -612,11 +734,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-developer-extended-square"
 kind = "text"
-text = "${game.developer}"
+text = "${game.developer|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h", w = 0.22, x = 0.7515, y = 0.547 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h"
 when = { aspect = ["square"] }
@@ -625,11 +748,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-developer-extended-wide"
 kind = "text"
-text = "${game.developer}"
+text = "${game.developer|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h_2", w = 0.17, x = 0.67269, y = 0.615 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h_2"
 when = { aspect = ["wide"] }
@@ -638,11 +762,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-publisher-extended"
 kind = "text"
-text = "${game.publisher}"
+text = "${game.publisher|@game.unknown}"
 rect = { h = "$game-releasedate-extended_rect_h", w = 0.164, x = 0.67219, y = 0.66 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-releasedate-extended_rect_h"
 when = { aspect = ["classic"] }
@@ -651,11 +776,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-publisher-extended-square"
 kind = "text"
-text = "${game.publisher}"
+text = "${game.publisher|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h", w = 0.22, x = 0.7515, y = 0.5925 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
 size = "$game-rating-extended_rect_h"
 when = { aspect = ["square"] }
@@ -664,12 +790,61 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-publisher-extended-wide"
 kind = "text"
-text = "${game.publisher}"
+text = "${game.publisher|@game.unknown}"
 rect = { h = "$game-rating-extended_rect_h_2", w = 0.17, x = 0.67269, y = 0.666 }
 anchor = "left"
 color = "$gameMetadataColor"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-rating-extended_opacity"
+size = "$game-rating-extended_rect_h_2"
+when = { aspect = ["wide"] }
+z = 160
+
+[[view.grid-grid-detailed-flipped-gamelist.games.el]]
+id = "game-playtime-extended"
+kind = "text"
+text = "${game.playtime|@game.unplayed}"
+rect = { h = "$game-releasedate-extended_rect_h", w = 0.092, x = 0.87519, y = 0.66 }
+anchor = "left"
+color = "$gameMetadataColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
+opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
+size = "$game-releasedate-extended_rect_h"
+when = { aspect = ["classic"] }
+z = 160
+
+[[view.grid-grid-detailed-flipped-gamelist.games.el]]
+id = "game-playtime-extended-square"
+kind = "text"
+text = "${game.playtime|@game.unplayed}"
+rect = { h = "$game-rating-extended_rect_h", w = 0.1685, x = 0.559, y = 0.635 }
+anchor = "left"
+color = "$gameMetadataColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
+opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
+size = "$game-rating-extended_rect_h"
+when = { aspect = ["square"] }
+z = 160
+
+[[view.grid-grid-detailed-flipped-gamelist.games.el]]
+id = "game-playtime-extended-wide"
+kind = "text"
+text = "${game.playtime|@game.unplayed}"
+rect = { h = "$game-rating-extended_rect_h_2", w = 0.097, x = 0.87647, y = 0.666 }
+anchor = "left"
+color = "$gameMetadataColor"
+fit_text = "shrink"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
+opacity = "$game-rating-extended_opacity"
+shrink_min = 0.8
 size = "$game-rating-extended_rect_h_2"
 when = { aspect = ["wide"] }
 z = 160
@@ -681,8 +856,10 @@ text = "${game.description}"
 rect = { h = "$game-description_rect_h", w = 0.4268, x = 0.75, y = "$game-description_rect_y" }
 anchor = "top"
 color = "$gameMetadataColor"
+container = { delay = 8.0, reset = 7.0, speed = 0.6 }
 font = "_inc/fonts/Oxygen-Regular.ttf"
 line = "$game-description_line"
+long_text = "roll"
 opacity = "$game-description_opacity"
 size = "$game-description_size"
 when = { aspect = ["classic"] }
@@ -696,8 +873,10 @@ text = "${game.description}"
 rect = { h = "$game-description_rect_h_2", w = 0.44, x = 0.75, y = "$game-description_rect_y_2" }
 anchor = "top"
 color = "$gameMetadataColor"
+container = { delay = 8.0, reset = 7.0, speed = 0.6 }
 font = "_inc/fonts/Oxygen-Regular.ttf"
 line = "$game-description_line_2"
+long_text = "roll"
 opacity = "$game-description_opacity"
 size = "$game-description_size_2"
 when = { aspect = ["square"] }
@@ -711,8 +890,10 @@ text = "${game.description}"
 rect = { h = "$game-description_rect_h_3", w = 0.43, x = 0.75, y = "$game-description_rect_y_3" }
 anchor = "top"
 color = "$gameMetadataColor"
+container = { delay = 8.0, reset = 7.0, speed = 0.6 }
 font = "_inc/fonts/Oxygen-Regular.ttf"
 line = "$game-description_line_3"
+long_text = "roll"
 opacity = "$game-description_opacity"
 size = "$game-description_size_3"
 when = { aspect = ["wide"] }
@@ -755,7 +936,7 @@ z = 12
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-metadata-background-image-base"
 kind = "image"
-src = ["_inc/images/detailed/gamelist-metadata-background-dark-base-medium.svg", "_inc/images/detailed/gamelist-metadata-background-dark-base.svg"]
+src = ["_inc/images/detailed/gamelist-metadata-background-dark-base-medium.png", "_inc/images/detailed/gamelist-metadata-background-dark-base.png"]
 rect = { h = 0.27457, w = 0.45, x = 0.745, y = 0.6622 }
 anchor = "center"
 fit = "stretch"
@@ -766,7 +947,7 @@ z = 16
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-metadata-background-image-base-square"
 kind = "image"
-src = ["_inc/images/detailed/gamelist-metadata-background-dark-base-tall.svg", "_inc/images/detailed/gamelist-metadata-background-dark-base.svg"]
+src = ["_inc/images/detailed/gamelist-metadata-background-dark-base-tall.png", "_inc/images/detailed/gamelist-metadata-background-dark-base.png"]
 rect = { h = 0.39436, w = 0.45, x = 0.75, y = 0.61 }
 anchor = "center"
 fit = "stretch"
@@ -777,7 +958,7 @@ z = 16
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-metadata-background-image-base-wide"
 kind = "image"
-src = ["_inc/images/detailed/gamelist-metadata-background-dark-base.svg", "_inc/images/detailed/gamelist-metadata-background-dark-base.svg"]
+src = ["_inc/images/detailed/gamelist-metadata-background-dark-base.png", "_inc/images/detailed/gamelist-metadata-background-dark-base.png"]
 rect = { h = 0.29287, w = 0.45, x = 0.75, y = 0.6422 }
 anchor = "center"
 fit = "stretch"
@@ -788,42 +969,45 @@ z = 16
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-name-base"
 kind = "text"
-text = "${game.name}"
+text = "${game.name|@game.unknown}"
 rect = { h = 0.032, w = 0.3995, x = 0.56619, y = 0.552 }
 anchor = "left"
 color = "#BBBBBBFF"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.032
-valign = "top"
 when = { aspect = ["classic"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-name-base-square"
 kind = "text"
-text = "${game.name}"
+text = "${game.name|@game.unknown}"
 rect = { h = 0.028, w = 0.388, x = 0.582, y = 0.44 }
 anchor = "left"
 color = "#BBBBBBFF"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.028
-valign = "top"
 when = { aspect = ["square"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-name-base-wide"
 kind = "text"
-text = "${game.name}"
+text = "${game.name|@game.unknown}"
 rect = { h = 0.033, w = 0.41, x = 0.563, y = 0.525 }
 anchor = "left"
 color = "#BBBBBBFF"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.033
-valign = "top"
 when = { aspect = ["wide"] }
 z = 160
 
@@ -833,11 +1017,12 @@ kind = "rating"
 rect = { h = 0.026, w = 0.0975, x = 0.57319, y = 0.625 }
 anchor = "center"
 color = "#BBBBBBFF"
+empty = "#BBBBBBFF"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.026
 spacing = 0.0
-star = "_inc/images/icon-star-filled.svg"
-star_empty = "_inc/images/icon-star-unfilled.svg"
+star = "_inc/images/icon-star-filled.png"
+star_empty = "_inc/images/icon-star-unfilled.png"
 when = { aspect = ["classic"] }
 z = 160
 
@@ -847,11 +1032,12 @@ kind = "rating"
 rect = { h = 0.028, w = 0.14, x = 0.613, y = 0.51 }
 anchor = "center"
 color = "#BBBBBBFF"
+empty = "#BBBBBBFF"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.028
 spacing = 0.0
-star = "_inc/images/icon-star-filled.svg"
-star_empty = "_inc/images/icon-star-unfilled.svg"
+star = "_inc/images/icon-star-filled.png"
+star_empty = "_inc/images/icon-star-unfilled.png"
 when = { aspect = ["square"] }
 z = 160
 
@@ -861,22 +1047,24 @@ kind = "rating"
 rect = { h = 0.033, w = 0.09281, x = 0.579, y = 0.602 }
 anchor = "center"
 color = "#BBBBBBFF"
+empty = "#BBBBBBFF"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.033
 spacing = 0.0
-star = "_inc/images/icon-star-filled.svg"
-star_empty = "_inc/images/icon-star-unfilled.svg"
+star = "_inc/images/icon-star-filled.png"
+star_empty = "_inc/images/icon-star-unfilled.png"
 when = { aspect = ["wide"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-releasedate-base"
 kind = "text"
-text = "${game.year}"
+text = "${game.year|@game.unknown}"
 rect = { h = 0.032, w = 0.075, x = 0.682, y = 0.625 }
 anchor = "left"
 color = "#BBBBBBFF"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.032
 when = { aspect = ["classic"] }
@@ -885,11 +1073,12 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-releasedate-base-square"
 kind = "text"
-text = "${game.year}"
+text = "${game.year|@game.unknown}"
 rect = { h = 0.028, w = 0.198, x = 0.774, y = 0.51 }
 anchor = "left"
 color = "#BBBBBBFF"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "ellipsis"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.028
 when = { aspect = ["square"] }
@@ -898,13 +1087,15 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-releasedate-base-wide"
 kind = "text"
-text = "${game.year}"
-rect = { h = 0.033, w = 0.1275, x = 0.679, y = 0.604 }
+text = "${game.year|@game.unknown}"
+rect = { h = 0.033, w = 0.1115, x = 0.679, y = 0.604 }
 anchor = "left"
 color = "#BBBBBBFF"
 fit_text = "shrink"
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "clip"
 opacity = "$game-metadata-background-shadow-base_opacity"
+shrink_min = 0.8
 size = 0.033
 when = { aspect = ["wide"] }
 z = 160
@@ -912,49 +1103,52 @@ z = 160
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-genre-base"
 kind = "text"
-text = "${game.genre}"
+text = "${game.genre|@game.unknown}"
 rect = { h = 0.032, w = 0.148, x = 0.818, y = 0.625 }
 anchor = "left"
 color = "#BBBBBBFF"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.032
-valign = "top"
 when = { aspect = ["classic"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-genre-base-square"
 kind = "text"
-text = "${game.genre}"
+text = "${game.genre|@game.unknown}"
 rect = { h = 0.028, w = 0.39, x = 0.582, y = 0.585 }
 anchor = "left"
 color = "#BBBBBBFF"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.028
-valign = "top"
 when = { aspect = ["square"] }
 z = 160
 
 [[view.grid-grid-detailed-flipped-gamelist.games.el]]
 id = "game-genre-base-wide"
 kind = "text"
-text = "${game.genre}"
+text = "${game.genre|@game.unknown}"
 rect = { h = 0.033, w = 0.1585, x = 0.8145, y = 0.604 }
 anchor = "left"
 color = "#BBBBBBFF"
+container = { delay = 4.5, speed = 1.0 }
 font = "_inc/fonts/Gilroy-Bold.ttf"
+long_text = "marquee"
 opacity = "$game-metadata-background-shadow-base_opacity"
 size = 0.033
-valign = "top"
 when = { aspect = ["wide"] }
 z = 160
 
-# Detalhes: a tela de jogos com a capa, a ficha e os botões no lugar da lista.
+# Detalhes: a tela de jogos do tema, com os botões no pé da lista, nas cores dela.
 [view.grid-grid-detailed-flipped-gamelist.details]
 base = "games"
-remove = ["grid"]
+remove = ["help"]
 
 [[view.grid-grid-detailed-flipped-gamelist.details.el]]
 id = "game-description"
@@ -969,23 +1163,13 @@ id = "game-description-wide"
 long_text = "scroll"
 
 [[view.grid-grid-detailed-flipped-gamelist.details.el]]
-id = "fundo-ficha"
-kind = "rect"
-rect = { h = 0.87759, w = 0.45101, x = 0.03439, y = 0.02561 }
-fill = "#00000099"
-radius = 0.012
-z = 899
-
-[[view.grid-grid-detailed-flipped-gamelist.details.el]]
-id = "capa"
-kind = "image"
-src = ["game.cover", "game.screenshot"]
-rect = { h = 0.71299, w = 0.42222, x = 0.04879, y = 0.04 }
-radius = 0.01
-z = 900
-
-[[view.grid-grid-detailed-flipped-gamelist.details.el]]
 id = "botoes"
 kind = "actions"
-rect = { h = 0.075, w = 0.42222, x = 0.04879, y = 0.78694 }
+rect = { h = 0.03, w = 0.5, x = 0.5, y = 0.9637 }
 z = 900
+align = "right"
+fill = "#00000000"
+font = "_inc/fonts/Gilroy-Bold.ttf"
+color = "#FFFFFFFF"
+selected_fill = "$clockColor"
+selected_color = "#FFFFFFFF"
